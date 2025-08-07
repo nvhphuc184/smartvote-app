@@ -1,0 +1,10 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/settings/page": "app/settings/page.js",
+  "/statistics/page": "app/statistics/page.js",
+  "/my-polls/page": "app/my-polls/page.js",
+  "/create-poll/page": "app/create-poll/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/poll/[id]/vote/page": "app/poll/[id]/vote/page.js"
+}
